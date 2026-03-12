@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>巴黎松弛度假计划 | Paris Vacation Guide 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Noto+Serif+SC:wght@300;400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #c9a96e;
+  --gold-light: #e8d5a8;
+  --gold-dark: #a88b4a;
+  --navy: #0a1628;
+  --navy-mid: #152238;
+  --charcoal: #1a1a2e;
+  --cream: #faf6f1;
+  --warm-white: #f8f5f0;
+  --text: #2d3748;
+  --text-light: #8a8a8a;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', 'Noto Serif SC', sans-serif;
+  color: var(--text);
+  background: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══ HERO ═══ */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1511739001486-6bfe10ce65f6?w=1920&q=80') center/cover;
+  filter: brightness(0.35);
+  transform: scale(1.05);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+.hero-ornament {
+  width: 60px; height: 1px;
+  background: var(--gold);
+  margin: 0 auto 30px;
+}
+.hero-title {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: clamp(36px, 6vw, 72px);
+  letter-spacing: 12px;
+  margin-bottom: 20px;
+  color: white;
+}
+.hero-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(16px, 2.5vw, 28px);
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 40px;
+}
+.hero-date {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  letter-spacing: 4px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 10px;
+}
+.hero-names {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 6px;
+}
+.hero-diamond {
+  width: 8px; height: 8px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  margin: 25px auto;
+}
+.hero-tagline {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: 15px;
+  color: var(--gold-light);
+  letter-spacing: 10px;
+}
+
+/* ═══ NAV ═══ */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 22, 40, 0.97);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(201,169,110,0.2);
+  padding: 0;
+}
+.sticky-nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4px 0;
+}
+.sticky-nav a {
+  display: block;
+  padding: 12px 16px;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  white-space: nowrap;
+  font-family: 'Inter', sans-serif;
+}
+.sticky-nav a:hover,
+.sticky-nav a.active {
+  color: var(--gold);
+  background: rgba(201,169,110,0.08);
+}
+/* ═══ MOBILE NAV TOGGLE ═══ */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 3px;
+  padding: 14px 20px;
+  width: 100%;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+}
+.nav-toggle::after {
+  content: ' ▾';
+}
+
+/* ═══ SECTIONS ═══ */
+.section-dark {
+  background: var(--navy);
+  color: white;
+  padding: 80px 0;
+}
+.section-cream {
+  background: var(--cream);
+  padding: 80px 0;
+}
+.section-white {
+  background: white;
+  padding: 80px 0;
+}
+.section-charcoal {
+  background: var(--charcoal);
+  color: white;
+  padding: 80px 0;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+.container-wide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ═══ SECTION HEADERS ═══ */
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.section-header .label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+.section-header h2 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: 6px;
+  margin-bottom: 20px;
+}
+.section-header .divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.section-header .divider-line {
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+}
+.section-header .divider-dot {
+  width: 6px; height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+/* ═══ FULL-WIDTH IMAGE BANNER ═══ */
+.image-banner {
+  position: relative;
+  height: 50vh;
+  min-height: 350px;
+  overflow: hidden;
+}
+.image-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.image-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10,22,40,0.3), rgba(10,22,40,0.7));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+.image-banner .overlay h3 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: 36px;
+  letter-spacing: 8px;
+  margin-bottom: 10px;
+}
+.image-banner .overlay .sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  letter-spacing: 4px;
+  color: var(--gold);
+}
+
+/* ═══ DAY HEADERS ═══ */
+.day-hero {
+  position: relative;
+  height: 40vh;
+  min-height: 280px;
+  overflow: hidden;
+}
+.day-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.day-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(10,22,40,0.75), rgba(10,22,40,0.5));
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+}
+.day-badge {
+  width: 90px; height: 90px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-right: 40px;
+  flex-shrink: 0;
+}
+.day-badge .num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+}
+.day-badge .label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--gold-light);
+  text-transform: uppercase;
+}
+.day-info h3 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: 28px;
+  color: white;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+.day-info .sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+.day-info .highlights {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 8px;
+  letter-spacing: 2px;
+}
+
+/* ═══ SCHEDULE TABLE ═══ */
+.schedule {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 30px 0;
+}
+.schedule th {
+  background: var(--navy);
+  color: var(--gold);
+  padding: 14px 20px;
+  text-align: left;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.schedule td {
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  vertical-align: top;
+}
+.schedule tr:nth-child(even) td { background: var(--warm-white); }
+.schedule .time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  color: var(--gold-dark);
+  white-space: nowrap;
+  font-weight: 600;
+}
+.schedule .activity { font-size: 14px; line-height: 1.8; }
+.schedule .activity strong { color: var(--navy); }
+.schedule .activity .addr { color: var(--text-light); font-size: 13px; }
+
+.tip-box {
+  background: linear-gradient(135deg, rgba(201,169,110,0.08), rgba(201,169,110,0.03));
+  border-left: 3px solid var(--gold);
+  padding: 20px 25px;
+  margin: 20px 0 40px;
+  font-size: 13px;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+.tip-box strong { color: var(--gold-dark); }
+
+/* ═══ LOCATION CARDS ═══ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin: 40px 0;
+}
+.card {
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+.card-img {
+  height: 220px;
+  overflow: hidden;
+}
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.card:hover .card-img img { transform: scale(1.08); }
+.card-body {
+  padding: 25px;
+}
+.card-body .tag {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.card-body h4 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin-bottom: 4px;
+  color: var(--navy);
+}
+.card-body .en-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  color: var(--gold-dark);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.card-body .addr {
+  font-size: 12px;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+.card-body .desc {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+/* Dark background cards */
+.section-dark .card { background: var(--navy-mid); }
+.section-dark .card-body h4 { color: white; }
+.section-dark .card-body .desc { color: rgba(255,255,255,0.7); }
+.section-dark .card-body .addr { color: rgba(255,255,255,0.4); }
+.section-charcoal .card { background: var(--navy); }
+.section-charcoal .card-body h4 { color: white; }
+.section-charcoal .card-body .desc { color: rgba(255,255,255,0.7); }
+.section-charcoal .card-body .addr { color: rgba(255,255,255,0.4); }
+
+/* ═══ INFO TABLE ═══ */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+}
+.info-table th {
+  background: var(--navy);
+  color: var(--gold);
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+.info-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(201,169,110,0.15);
+  font-size: 14px;
+}
+.info-table tr:nth-child(even) td { background: var(--warm-white); }
+.info-table .label-cell {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 600;
+  color: var(--navy);
+  width: 100px;
+}
+.section-dark .info-table td { color: rgba(255,255,255,0.8); border-color: rgba(255,255,255,0.05); }
+.section-dark .info-table tr:nth-child(even) td { background: rgba(255,255,255,0.03); }
+.section-dark .info-table .label-cell { color: var(--gold-light); }
+
+/* ═══ CRUISE CARDS ═══ */
+.cruise-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 40px 0;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.cruise-card .img-side { min-height: 300px; }
+.cruise-card .img-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cruise-card .text-side {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cruise-card .text-side .tag {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.cruise-card .text-side h4 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: var(--navy);
+}
+.cruise-card .text-side .price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+.cruise-card .text-side ul {
+  list-style: none;
+  padding: 0;
+}
+.cruise-card .text-side li {
+  font-size: 13px;
+  line-height: 2;
+  color: var(--text);
+  padding-left: 15px;
+  position: relative;
+}
+.cruise-card .text-side li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+}
+
+/* ═══ EXPENSE TABLE ═══ */
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+}
+.expense-table th {
+  background: var(--navy);
+  color: var(--gold);
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+.expense-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(201,169,110,0.1);
+}
+.expense-table tr:nth-child(even) td { background: var(--warm-white); }
+.expense-table .total td {
+  background: var(--gold) !important;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ═══ FOOTER ═══ */
+.footer {
+  background: var(--navy);
+  text-align: center;
+  padding: 80px 40px;
+  border-top: 1px solid rgba(201,169,110,0.2);
+}
+.footer .closing {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  font-size: 24px;
+  color: white;
+  letter-spacing: 6px;
+  margin-bottom: 15px;
+}
+.footer .sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  color: var(--gold);
+  letter-spacing: 4px;
+}
+
+/* ═══ NEW CSS RULES ═══ */
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.btn { display: inline-flex; align-items: center; gap: 5px; padding: 6px 14px; border: 1px solid var(--gold); border-radius: 20px; color: var(--gold); text-decoration: none; font-size: 11px; letter-spacing: 1px; transition: all 0.3s; background: transparent; }
+.btn:hover { background: var(--gold); color: var(--navy); }
+.section-cream .btn, .section-white .btn { border-color: var(--gold-dark); color: var(--gold-dark); }
+.section-cream .btn:hover, .section-white .btn:hover { background: var(--gold-dark); color: white; }
+.rating { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 12px; }
+.rating a { color: var(--gold); text-decoration: none; }
+.rating a:hover { text-decoration: underline; }
+.rating .stars { color: #f5c518; }
+.price-tag { font-family: 'Cormorant Garamond', serif; font-size: 14px; color: var(--gold); }
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+.schedule a { color: inherit; }
+.schedule .links { font-size: 12px; margin-top: 6px; }
+.schedule .links a { color: var(--gold-dark); text-decoration: none; margin-right: 12px; }
+.schedule .links a:hover { text-decoration: underline; }
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 768px) {
+  .cards-grid { grid-template-columns: 1fr; }
+  .cruise-card { grid-template-columns: 1fr; }
+  .day-hero .overlay { padding: 0 30px; }
+  .day-badge { width: 70px; height: 70px; margin-right: 20px; }
+  .day-badge .num { font-size: 28px; }
+  .container, .container-wide { padding: 0 20px; }
+  .nav-toggle { display: block; }
+  .sticky-nav ul {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 0 8px;
+  }
+  .sticky-nav ul.open {
+    display: flex;
+  }
+  .sticky-nav a {
+    padding: 12px 20px;
+    border-bottom: 1px solid rgba(201,169,110,0.08);
+  }
+}
+
+@media print {
+  .sticky-nav { display: none; }
+  .hero { height: auto; min-height: 400px; }
+  .card:hover { transform: none; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-ornament"></div>
+    <div class="hero-date">2026 . 3 . 17 — 3 . 24</div>
+    <h1 class="hero-title">巴黎度假计划</h1>
+    <div class="hero-subtitle">Paris Vacation Guide</div>
+    <div class="hero-diamond"></div>
+    <div class="hero-names">姚云鹤 &amp; 夫人 &nbsp;|&nbsp; 双人行</div>
+    <div style="height:30px"></div>
+    <div class="hero-tagline">松弛 · 有腔调 · 享受生活</div>
+  </div>
+</section>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav class="sticky-nav">
+  <button class="nav-toggle" onclick="document.querySelector('.sticky-nav ul').classList.toggle('open'); this.classList.toggle('active')">导航菜单</button>
+  <ul>
+    <li><a href="#overview">概览</a></li>
+    <li><a href="#itinerary">行程</a></li>
+    <li><a href="#coffee">咖啡</a></li>
+    <li><a href="#patisserie">甜品</a></li>
+    <li><a href="#shopping">购物</a></li>
+    <li><a href="#cruise">游船</a></li>
+    <li><a href="#restaurants">餐厅</a></li>
+    <li><a href="#practical">实用</a></li>
+    <li><a href="#expense">费用</a></li>
+  </ul>
+</nav>
+<script>
+// 移动端点击导航项后自动收起菜单
+document.querySelectorAll('.sticky-nav a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.querySelector('.sticky-nav ul').classList.remove('open');
+  });
+});
+</script>
+
+<!-- ═══════════ OVERVIEW ═══════════ -->
+<section id="overview" class="section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Chapter One</div>
+      <h2>行程概览</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="info-table">
+      <tr><td class="label-cell">目的地</td><td>法国巴黎</td></tr>
+      <tr><td class="label-cell">日期</td><td>2026年3月17日 — 3月24日（7晚8天）</td></tr>
+      <tr><td class="label-cell">旅行者</td><td>2人（姚云鹤 + 太太）</td></tr>
+      <tr><td class="label-cell">酒店</td><td>共和广场万丽酒店 Renaissance Paris Republique Hotel</td></tr>
+      <tr><td class="label-cell">去程航班</td><td>CA933 | 3月17日 | 北京首都T3 13:30 → 巴黎戴高乐T1 17:45</td></tr>
+      <tr><td class="label-cell">回程航班</td><td>CA934 | 3月24日 | 巴黎戴高乐T1 19:30 → 北京首都T3 次日12:30</td></tr>
+      <tr><td class="label-cell">预算</td><td>品质不限，主打享受</td></tr>
+      <tr><td class="label-cell">出行风格</td><td>松弛度假，不赶景点 | 步行 + 出租车（不坐地铁）</td></tr>
+    </table>
+    <div class="tip-box" style="border-left-color: var(--gold); color: rgba(255,255,255,0.6);">
+      <strong>旅行基调：</strong>这不是一次赶景点的旅行，而是一场松弛的、有腔调的巴黎生活体验。每天11点后出门，睡到自然醒，午餐-下午闲逛-晚餐的节奏。
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ITINERARY ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1549144511-f099e773c147?w=1600&q=80" alt="Paris">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Two</div>
+    <h3>七日行程安排</h3>
+    <div class="sub">7-Day Itinerary</div>
+  </div>
+</div>
+<section id="itinerary">
+
+<!-- DAY 1 -->
+<div class="day-hero">
+  <img src="https://images.unsplash.com/photo-1550340499-a6c60fc8287c?w=1600&q=80" alt="Paris Streets">
+  <div class="overlay">
+    <div class="day-badge"><div class="num">1</div><div class="label">Day</div></div>
+    <div class="day-info">
+      <h3>初到巴黎，慢慢醒来</h3>
+      <div class="sub">3月18日 · 周三</div>
+      <div class="highlights">孚日广场 · Fragments Coffee · Bistrot des Tournelles</div>
+    </div>
+  </div>
+</div>
+<div class="section-cream">
+  <div class="container">
+    <table class="schedule">
+      <tr><th>时间</th><th>活动安排</th></tr>
+      <tr><td class="time">11:00</td><td class="activity">自然醒，酒店附近散步，感受巴黎街头氛围</td></tr>
+      <tr><td class="time">13:00</td><td class="activity"><strong>午餐 → Cafe des Musees</strong><br><span class="addr">49 rue de Turenne, 3区</span><br>经典法式小酒馆，招牌红酒炖牛肉（Le Figaro评选巴黎最佳）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Cafe+des+Musees+49+rue+de+Turenne+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Cafe+des+Musees+Paris" target="_blank">⭐ 点评</a><span>💰 25-40€/人</span></div></td></tr>
+      <tr><td class="time">15:00</td><td class="activity">漫步<strong>孚日广场</strong>（Place des Vosges），巴黎最古老的广场<br><strong>咖啡 → Fragments Coffee</strong> <span class="addr">| 76 rue des Tournelles, 3区</span><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Fragments+Coffee+76+rue+des+Tournelles+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Fragments+Coffee+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">19:30</td><td class="activity"><strong>晚餐 → Bistrot des Tournelles</strong><br><span class="addr">6 rue des Tournelles, 4区</span><br>Le Fooding 2023年度最佳小酒馆，现代法式料理<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Bistrot+des+Tournelles+6+rue+des+Tournelles+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Bistrot+des+Tournelles+Paris" target="_blank">⭐ 点评</a><span>💰 37-58€/人</span></div></td></tr>
+    </table>
+    <div class="tip-box"><strong>Tips：</strong>今天刚到，以适应时差和感受氛围为主，不要安排太多。</div>
+  </div>
+</div>
+
+<!-- DAY 2 -->
+<div class="day-hero">
+  <img src="https://images.unsplash.com/photo-1578836537282-3171d77f8632?w=1600&q=80" alt="Le Marais">
+  <div class="overlay">
+    <div class="day-badge"><div class="num">2</div><div class="label">Day</div></div>
+    <div class="day-info">
+      <h3>玛黑区中古探店日</h3>
+      <div class="sub">3月19日 · 周四</div>
+      <div class="highlights">Fringe Coffee · Chez Janou · 中古店巡游 · Auberge Nicolas Flamel</div>
+    </div>
+  </div>
+</div>
+<div class="section-white">
+  <div class="container">
+    <table class="schedule">
+      <tr><th>时间</th><th>活动安排</th></tr>
+      <tr><td class="time">11:00</td><td class="activity"><strong>咖啡 → Fringe Coffee</strong><br><span class="addr">106 rue de Turenne, 3区</span><br>摄影画廊+精品咖啡<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Fringe+Coffee+106+rue+de+Turenne+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Fringe+Coffee+Paris" target="_blank">⭐ 点评</a><a href="https://www.fringecoffeeparis.com/" target="_blank">📞 预订</a></div></td></tr>
+      <tr><td class="time">13:00</td><td class="activity"><strong>午餐 → Chez Janou</strong><br><span class="addr">2 rue Roger Verlomme, 3区</span><br>普罗旺斯风味，80+种茴香酒，无限巧克力慕斯<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Chez+Janou+2+rue+Roger+Verlomme+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Chez+Janou+Paris" target="_blank">⭐ 点评</a><a href="https://www.thefork.com/restaurant/chez-janou/39781" target="_blank">📞 预订</a><span>💰 30-55€/人</span></div></td></tr>
+      <tr><td class="time">15:00</td><td class="activity"><strong>中古店巡游（步行路线）</strong><br>Odetta（76 rue des Tournelles）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Odetta+76+rue+des+Tournelles+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Odetta+Paris" target="_blank">⭐ 点评</a></div>→ Gaijin Paris（20 rue du Pont aux Choux）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Gaijin+Paris+20+rue+du+Pont+aux+Choux+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Gaijin+Paris" target="_blank">⭐ 点评</a></div>→ Vintage Paris（97 rue Vieille du Temple）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Vintage+Paris+97+rue+Vieille+du+Temple+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Vintage+Paris" target="_blank">⭐ 点评</a></div>→ Free'P'Star（52 rue de la Verrerie）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Free+P+Star+52+rue+de+la+Verrerie+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Free+P+Star+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">17:00</td><td class="activity"><strong>甜品 → L'Éclair de Génie</strong><br><span class="addr">14 rue Pavee, 4区</span><br>Christophe Adam主厨，创意闪电泡芙<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=L+Eclair+de+Genie+14+rue+Pavee+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=L+Eclair+de+Genie+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">19:30</td><td class="activity"><strong>晚餐 → Auberge Nicolas Flamel</strong><br><span class="addr">51 rue Montmorency, 3区</span><br>米其林一星，巴黎最古老建筑（1407年）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Auberge+Nicolas+Flamel+51+rue+Montmorency+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Auberge+Nicolas+Flamel+Paris" target="_blank">⭐ 点评</a><a href="https://auberge-nicolas-flamel.fr" target="_blank">📞 预订</a><span>💰 128-178€/人</span></div></td></tr>
+    </table>
+    <div class="tip-box"><strong>Tips：</strong>中古店集中在玛黑区，步行即可串联。Auberge Nicolas Flamel需提前2-3周预订。</div>
+  </div>
+</div>
+
+<!-- DAY 3 -->
+<div class="day-hero">
+  <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=1600&q=80" alt="Macarons">
+  <div class="overlay">
+    <div class="day-badge"><div class="num">3</div><div class="label">Day</div></div>
+    <div class="day-info">
+      <h3>买手店 &amp; 甜品日</h3>
+      <div class="sub">3月20日 · 周五</div>
+      <div class="highlights">Cafe Loustic · Merci · Pierre Hermé · Dover Street Market</div>
+    </div>
+  </div>
+</div>
+<div class="section-cream">
+  <div class="container">
+    <table class="schedule">
+      <tr><th>时间</th><th>活动安排</th></tr>
+      <tr><td class="time">11:00</td><td class="activity"><strong>咖啡 → Cafe Loustic</strong><br><span class="addr">40 rue Chapon, 3区</span><br>La Marzocco咖啡机，每周更换产地咖啡豆<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Cafe+Loustic+40+rue+Chapon+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Cafe+Loustic+Paris" target="_blank">⭐ 点评</a><a href="https://www.cafeloustic.com/" target="_blank">📞 预订</a></div></td></tr>
+      <tr><td class="time">13:00</td><td class="activity"><strong>午餐 → Parcelles</strong><br><span class="addr">13 rue Chapon, 3区</span><br>1936年风格小酒馆，铜制吧台+复古瓷砖<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Parcelles+13+rue+Chapon+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Parcelles+Paris" target="_blank">⭐ 点评</a><span>💰 50-55€/人</span></div></td></tr>
+      <tr><td class="time">15:00</td><td class="activity"><strong>买手店巡游</strong><br>Merci（111 blvd Beaumarchais）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Merci+111+blvd+Beaumarchais+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Merci+Paris" target="_blank">⭐ 点评</a></div>→ Dover Street Market（35-37 rue des Francs-Bourgeois）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Dover+Street+Market+35+rue+des+Francs+Bourgeois+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Dover+Street+Market+Paris" target="_blank">⭐ 点评</a></div>→ The Broken Arm（12 rue Perree）<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=The+Broken+Arm+12+rue+Perree+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=The+Broken+Arm+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">17:00</td><td class="activity"><strong>甜品 → Pierre Hermé</strong><br><span class="addr">18 rue Ste-Croix, 4区</span><br>殿堂级马卡龙<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Pierre+Herme+18+rue+Ste+Croix+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Pierre+Herme+Paris" target="_blank">⭐ 点评</a><a href="https://www.pierreherme.com/" target="_blank">📞 预订</a></div><br><strong>香水 → Frédéric Malle</strong> <span class="addr">| 13 rue des Francs-Bourgeois, 3区</span> | 顶级调香<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Frederic+Malle+13+rue+des+Francs+Bourgeois+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Frederic+Malle+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">19:30</td><td class="activity"><strong>晚餐 → Au Bourguignon du Marais</strong><br><span class="addr">52 rue Francois Miron, 4区</span><br>100%勃艮第酒单<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Au+Bourguignon+du+Marais+52+rue+Francois+Miron+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Au+Bourguignon+du+Marais+Paris" target="_blank">⭐ 点评</a><span>💰 30-45€/人</span></div></td></tr>
+    </table>
+    <div class="tip-box"><strong>Tips：</strong>Merci的文学咖啡馆适合逛累了歇脚。Pierre Hermé买手信很合适。</div>
+  </div>
+</div>
+
+<!-- DAY 4 -->
+<div class="day-hero">
+  <img src="https://images.unsplash.com/photo-1541264161-9a80f9a551ff?w=1600&q=80" alt="Saint Germain">
+  <div class="overlay">
+    <div class="day-badge"><div class="num">4</div><div class="label">Day</div></div>
+    <div class="day-info">
+      <h3>左岸漫步 &amp; 艺术</h3>
+      <div class="sub">3月21日 · 周六</div>
+      <div class="highlights">奥赛博物馆 · 圣日耳曼德佩 · 莎士比亚书店 · Le Comptoir du Relais</div>
+    </div>
+  </div>
+</div>
+<div class="section-white">
+  <div class="container">
+    <table class="schedule">
+      <tr><th>时间</th><th>活动安排</th></tr>
+      <tr><td class="time">11:00</td><td class="activity"><strong>奥赛博物馆 Musée d'Orsay</strong><br>印象派殿堂：莫奈、梵高、雷诺阿<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Musee+d+Orsay+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Musee+d+Orsay+Paris" target="_blank">⭐ 点评</a><a href="https://www.musee-orsay.fr/en/visit" target="_blank">📞 预订</a><span>💰 €17.50</span></div></td></tr>
+      <tr><td class="time">13:30</td><td class="activity"><strong>午餐 → Restaurant Allard</strong><br><span class="addr">41 rue St-Andre-des-Arts, 6区</span><br>1932年传奇，Alain Ducasse监制<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Restaurant+Allard+41+rue+St+Andre+des+Arts+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Restaurant+Allard+Paris" target="_blank">⭐ 点评</a><a href="https://www.restaurant-allard.fr/en/" target="_blank">📞 预订</a><span>💰 34-65€/人</span></div></td></tr>
+      <tr><td class="time">15:00</td><td class="activity">圣日耳曼德佩区漫步，花神咖啡馆和双叟咖啡馆外观<br>卢森堡公园短暂散步<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Jardin+du+Luxembourg+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Jardin+du+Luxembourg+Paris" target="_blank">⭐ 点评</a></div></td></tr>
+      <tr><td class="time">16:30</td><td class="activity"><strong>Shakespeare and Company</strong><br><span class="addr">37 rue de la Bûcherie, 5区</span><br>传奇英文书店<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Shakespeare+and+Company+37+rue+de+la+Bucherie+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Shakespeare+and+Company+Paris" target="_blank">⭐ 点评</a><a href="https://www.shakespeareandcompany.com/" target="_blank">📞 预订</a></div></td></tr>
+      <tr><td class="time">17:00</td><td class="activity"><strong>圣礼拜堂 Sainte-Chapelle</strong><br>最美哥特式彩色玻璃花窗<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Sainte+Chapelle+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Sainte+Chapelle+Paris" target="_blank">⭐ 点评</a><a href="https://www.sainte-chapelle.fr/en" target="_blank">📞 预订</a><span>💰 €13</span></div></td></tr>
+      <tr><td class="time">19:30</td><td class="activity"><strong>晚餐 → Le Comptoir du Relais</strong><br><span class="addr">5 carrefour de l'Odéon, 6区</span><br>Bistronomy先驱，Chef Yves Camdeborde<div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Le+Comptoir+du+Relais+5+carrefour+Odeon+Paris" target="_blank">📍 地图</a><a href="https://www.tripadvisor.com/Search?q=Le+Comptoir+du+Relais+Paris" target="_blank">⭐ 点评</a><a href="https://www.hotel-paris-relais-saint-germain.com/en/restaurant-le-comptoir" target="_blank">📞 预订</a><span>💰 35-50€/人</span></div></td></tr>
+    </table>
+    <div class="tip-box"><strong>Tips：</strong>左岸氛围和玛黑区完全不同，更文艺更学院。打车从酒店过去约15分钟。</div>
+  </div>
+</div>
+
+</section>
+    <!-- DAY 5: 塞纳河游船晚餐日 -->
+    <div class="day-hero" style="background-image: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=1600&q=80');">
+      <div class="day-overlay"></div>
+      <div class="day-badge">
+        <span class="day-number">5</span>
+        <div class="day-info">
+          <h2>塞纳河游船晚餐日</h2>
+          <p>3月22日 · 周日</p>
+          <p>Du Pain et des Idées · 圣路易岛 · Don Juan II</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="itinerary-section section-cream">
+      <div class="schedule-table">
+        <table>
+          <tr>
+            <td class="time">11:00</td>
+            <td>
+              <strong>Coffee → Ten Belles</strong><br/>
+              10 rue de la Grange aux Belles, 10区<br/>
+              烘焙工坊+面包房，酸面团面包
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Ten+Belles+10+rue+de+la+Grange+aux+Belles+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">11:30</td>
+            <td>
+              <strong>Du Pain et des Idées</strong><br/>
+              34 rue Yves Toudic, 10区<br/>
+              1870年历史建筑，100%有机面包，必点巧克力开心果卷<br/>
+              💰5-12€
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Du+Pain+et+des+Idees+34+rue+Yves+Toudic+Paris" target="_blank">Maps</a>
+                <a href="https://www.dupainetdesidees.com/" target="_blank">Web</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">13:00</td>
+            <td>
+              <strong>午餐 → Les Philosophes</strong><br/>
+              28 rue Vieille du Temple, 4区<br/>
+              露台用餐，法式洋葱汤<br/>
+              💰25-40€/人
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Les+Philosophes+28+rue+Vieille+du+Temple+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">14:30-16:00</td>
+            <td>
+              <strong>漫步 Pont Alexandre III（巴黎最美桥梁）→ 圣路易岛 Île Saint-Louis</strong>
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Pont+Alexandre+III+Paris" target="_blank">Maps</a>
+                <a href="https://maps.google.com/maps?q=Ile+Saint+Louis+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">16:30</td>
+            <td>
+              <strong>Berthillon冰淇淋</strong><br/>
+              31 rue Saint-Louis en l'Île, 4区<br/>
+              巴黎最著名冰淇淋
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Berthillon+31+rue+Saint+Louis+en+l'Ile+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">20:00</td>
+            <td>
+              <strong>🌟 Don Juan II 塞纳河米其林游船晚餐</strong><br/>
+              Port Debilly（面对埃菲尔铁塔）<br/>
+              Chef Frédéric Anton，2.5小时航程<br/>
+              💰240-250€/人
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Port+Debilly+Paris" target="_blank">Maps</a>
+                <a href="https://donjuan2.yachtsdeparis.fr/en" target="_blank">Web</a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="tip-box">
+        <strong>💡 今日贴士：</strong> 今晚是整个行程的高光时刻！建议着正装出席。提前1-2个月预订。
+      </div>
+    </section>
+
+    <!-- DAY 6: 蒙马特 & 香街 -->
+    <div class="day-hero" style="background-image: url('https://images.unsplash.com/photo-1551866442-64e75e911c23?w=1600&q=80');">
+      <div class="day-overlay"></div>
+      <div class="day-badge">
+        <span class="day-number">6</span>
+        <div class="day-info">
+          <h2>蒙马特高地 & 香榭丽舍</h2>
+          <p>3月23日 · 周一</p>
+          <p>圣心大教堂 · 香榭丽舍 · 特罗卡德罗</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="itinerary-section section-white">
+      <div class="schedule-table">
+        <table>
+          <tr>
+            <td class="time">11:00</td>
+            <td>
+              <strong>Coffee → Partisan Cafe</strong><br/>
+              36 rue de Turbigo, 3区<br/>
+              现场烘焙，搭配Stohrer羊角面包
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Partisan+Cafe+36+rue+de+Turbigo+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">12:00</td>
+            <td>
+              <strong>打车至蒙马特 Montmartre</strong>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">12:15-13:30</td>
+            <td>
+              <strong>圣心大教堂 Sacré-Cœur + Place du Tertre画家广场</strong><br/>
+              巴黎全景制高点<br/>
+              💰免费
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Sacre+Coeur+Paris" target="_blank">Maps</a>
+                <a href="https://www.tripadvisor.com/Search?q=Sacre+Coeur+Paris" target="_blank">TripAdvisor</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">13:30</td>
+            <td>
+              <strong>午餐 → Le Consulat</strong><br/>
+              18 rue Norvins, 18区<br/>
+              蒙马特标志性餐厅<br/>
+              💰20-35€/人
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Le+Consulat+18+rue+Norvins+Paris+18" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">15:00</td>
+            <td>
+              <strong>打车至香榭丽舍 Champs-Élysées</strong>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">15:30-16:30</td>
+            <td>
+              <strong>漫步Avenue Montaigne蒙田大道 奢侈品橱窗</strong>
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Avenue+Montaigne+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">17:00</td>
+            <td>
+              <strong>Trocadéro广场 远眺埃菲尔铁塔</strong><br/>
+              最佳拍照角度
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Trocadero+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">19:30</td>
+            <td>
+              <strong>晚餐 → Anne (Pavillon de la Reine)</strong><br/>
+              28 Place des Vosges, 4区<br/>
+              米其林一星，Chef Mathieu Pacaud<br/>
+              💰65-85€/人
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Pavillon+de+la+Reine+28+Place+des+Vosges+Paris" target="_blank">Maps</a>
+                <a href="https://en.pavillon-de-la-reine.com/restaurant" target="_blank">Web</a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="tip-box">
+        <strong>💡 今日贴士：</strong> 蒙田大道奢侈品店周一正常营业。从香街回玛黑区打车约20分钟。
+      </div>
+    </section>
+
+    <!-- DAY 7: 告别巴黎 -->
+    <div class="day-hero" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1600&q=80');">
+      <div class="day-overlay"></div>
+      <div class="day-badge">
+        <span class="day-number">7</span>
+        <div class="day-info">
+          <h2>最后的悠闲时光</h2>
+          <p>3月24日 · 周二</p>
+          <p>橘园美术馆 · 皇家宫殿 · 告别巴黎</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="itinerary-section section-cream">
+      <div class="schedule-table">
+        <table>
+          <tr>
+            <td class="time">10:30-12:00</td>
+            <td>
+              <strong>橘园美术馆 Musée de l'Orangerie</strong><br/>
+              莫奈巨幅《睡莲》真迹<br/>
+              💰€12.50
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Musee+de+l'Orangerie+Paris" target="_blank">Maps</a>
+                <a href="https://www.tripadvisor.com/Search?q=Musee+de+l'Orangerie+Paris" target="_blank">TripAdvisor</a>
+                <a href="https://www.musee-orangerie.fr/en" target="_blank">Web</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">12:30</td>
+            <td>
+              <strong>Coffee → La Caféothèque</strong><br/>
+              52 rue de l'Hôtel de Ville, 4区<br/>
+              2005年精品咖啡先驱
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=La+Cafeotheque+52+rue+Hotel+de+Ville+Paris" target="_blank">Maps</a>
+                <a href="https://lacafeotheque.com/" target="_blank">Web</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">13:00</td>
+            <td>
+              <strong>午餐 → Le Temps des Cerises</strong><br/>
+              31 rue de la Cerisaie, 4区<br/>
+              温馨邻里小酒馆<br/>
+              💰25-40€/人
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Le+Temps+des+Cerises+31+rue+de+la+Cerisaie+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">14:30</td>
+            <td>
+              <strong>皇家宫殿 Palais Royal</strong><br/>
+              花园+柱廊拍照，优雅告别巴黎<br/>
+              💰免费
+              <div class="links">
+                <a href="https://maps.google.com/maps?q=Palais+Royal+Paris" target="_blank">Maps</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">15:30</td>
+            <td>
+              <strong>回酒店收拾行李</strong>
+            </td>
+          </tr>
+          <tr>
+            <td class="time">17:00</td>
+            <td>
+              <strong>出租车前往戴高乐机场</strong><br/>
+              约55-65欧，45-60分钟
+            </td>
+          </tr>
+          <tr>
+            <td class="time">19:30</td>
+            <td>
+              <strong>CA934航班起飞，返回北京</strong><br/>
+              （次日12:30到达）
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="tip-box">
+        <strong>💡 今日贴士：</strong> 最后一天节奏更松，预留充足时间去机场。建议提前叫好出租车。
+      </div>
+    </section>
+  </section>
+
+<!-- ═══════════ COFFEE GUIDE ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&q=80" alt="Coffee" loading="lazy">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Three</div>
+    <h3>精品咖啡指南</h3>
+    <div class="sub">Coffee Guide · 8 Recommendations</div>
+  </div>
+</div>
+<section id="coffee" class="section-charcoal">
+  <div class="container-wide">
+    <div class="cards-grid">
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Fringe Coffee" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Specialty Coffee</div>
+          <h4>Fringe Coffee</h4>
+          <div class="en-name">摄影画廊+精品咖啡</div>
+          <div class="addr">106 rue de Turenne, 3区</div>
+          <div class="desc">北欧极简风格，埃塞俄比亚豆，手工饼干。艺术与咖啡的完美融合。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d8566651-Reviews-Fringe_Coffee-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 5€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=106+rue+de+Turenne,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://fringecoffeeparis.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d8566651-Reviews-Fringe_Coffee-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80" alt="Cafe Loustic" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Espresso Bar</div>
+          <h4>Cafe Loustic</h4>
+          <div class="en-name">La Marzocco精品浓缩</div>
+          <div class="addr">40 rue Chapon, 3区</div>
+          <div class="desc">巴黎最佳意式浓缩之一，每周更换产地咖啡豆。极致咖啡体验。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524186-Reviews-Cafe_Loustic-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 4€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=40+rue+Chapon,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://cafeloustic.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524186-Reviews-Cafe_Loustic-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80" alt="Fragments Coffee" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Pour Over</div>
+          <h4>Fragments Coffee</h4>
+          <div class="en-name">精选豆咖啡馆</div>
+          <div class="addr">76 rue des Tournelles, 3区</div>
+          <div class="desc">纯粹咖啡主义者的天堂，靠近孚日广场，不断轮换的全球精选豆。安静优雅的空间。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841903-Reviews-Fragments_Coffee-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 5€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=76+rue+des+Tournelles,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://www.fragmentscoffee.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841903-Reviews-Fragments_Coffee-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80" alt="Partisan Cafe" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Roastery</div>
+          <h4>Partisan Cafe</h4>
+          <div class="en-name">现场烘焙咖啡馆</div>
+          <div class="addr">36 rue de Turbigo, 3区</div>
+          <div class="desc">现场烘焙，宽敞明亮的转角位，搭配Stohrer的羊角面包。烘焙香气与咖啡香气交织。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d8566680-Reviews-Partisan_Cafe-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 6€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=36+rue+de+Turbigo,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://www.partisan-cafe.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d8566680-Reviews-Partisan_Cafe-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80" alt="Ten Belles" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Bakery + Café</div>
+          <h4>Ten Belles</h4>
+          <div class="en-name">烘焙工坊+面包房</div>
+          <div class="addr">10 rue de la Grange aux Belles, 10区</div>
+          <div class="desc">烘焙工坊+面包房，酸面团面包一绝。酒店步行可达，早餐首选目的地。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2191945-Reviews-Ten_Belles-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 7€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=10+rue+de+la+Grange+aux+Belles,+Paris+10" target="_blank" class="btn">📍 地图</a> <a href="https://tenbelles.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2191945-Reviews-Ten_Belles-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800&q=80" alt="La Caféothèque" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Pioneer</div>
+          <h4>La Caféothèque</h4>
+          <div class="en-name">2005年精品咖啡先驱</div>
+          <div class="addr">52 rue de l'Hôtel de Ville, 4区</div>
+          <div class="desc">2005年开业的先驱，丰富的全球单一产地咖啡选择。巴黎精品咖啡运动的鼻祖。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524088-Reviews-La_Cafeotheque-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 5€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=52+rue+de+l'Hôtel+de+Ville,+Paris+4" target="_blank" class="btn">📍 地图</a> <a href="https://lacafeotheque.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524088-Reviews-La_Cafeotheque-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=800&q=80" alt="Substance Cafe" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Minimalist</div>
+          <h4>Substance Cafe</h4>
+          <div class="en-name">极简主义咖啡体验</div>
+          <div class="addr">30 rue Dussoubs, 2区</div>
+          <div class="desc">极简主义极致体验：无外带杯、无糖、无音乐。需预约，纯粹感受咖啡本身的灵魂。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841804-Reviews-Substance_Cafe-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 8€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=30+rue+Dussoubs,+Paris+2" target="_blank" class="btn">📍 地图</a> <a href="https://substancecafe.fr" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841804-Reviews-Substance_Cafe-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=800&q=80" alt="Cafe Kitsune" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Japanese Fusion</div>
+          <h4>Cafe Kitsune</h4>
+          <div class="en-name">日式精品咖啡馆</div>
+          <div class="addr">30 rue du Vertbois, 3区</div>
+          <div class="desc">日式风格咖啡馆，抹茶+精品咖啡。Maison Kitsuné旗下，精致美学与东方韵味。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841805-Reviews-Cafe_Kitsune-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 6€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=30+rue+du+Vertbois,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://maisonkitsune.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d12841805-Reviews-Cafe_Kitsune-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PATISSERIE GUIDE ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1600&q=80" alt="French Pastries" loading="lazy">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Four</div>
+    <h3>甜品店指南</h3>
+    <div class="sub">Pâtisserie Guide · 8 Recommendations</div>
+  </div>
+</div>
+<section id="patisserie" class="section-dark">
+  <div class="container-wide">
+    <div class="cards-grid">
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=800&q=80" alt="L'Éclair de Génie" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Éclair Artisan</div>
+          <h4>L'Éclair de Génie</h4>
+          <div class="en-name">创意闪电泡芙</div>
+          <div class="addr">14 rue Pavee, 4区</div>
+          <div class="desc">Christophe Adam主厨，创意闪电泡芙，季节限定口味。将经典法式甜品演绎为艺术品。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577644-Reviews-L_Eclair_de_Genie-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 5-8€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=14+rue+Pavee,+Paris+4" target="_blank" class="btn">📍 地图</a> <a href="https://leclairdegenie.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577644-Reviews-L_Eclair_de_Genie-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?w=800&q=80" alt="Yann Couvreur" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Rising Star</div>
+          <h4>Yann Couvreur</h4>
+          <div class="en-name">每次仅8款甜品</div>
+          <div class="addr">23bis rue des Rosiers, 4区</div>
+          <div class="desc">每次仅供应8款新鲜甜品，马达加斯加香草千层酥。新生代甜品界的耀眼明星。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577634-Reviews-Yann_Couvreur-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 8-12€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=23bis+rue+des+Rosiers,+Paris+4" target="_blank" class="btn">📍 地图</a> <a href="https://yanncouvreur.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577634-Reviews-Yann_Couvreur-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=800&q=80" alt="Pierre Hermé" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Macaron King</div>
+          <h4>Pierre Hermé</h4>
+          <div class="en-name">殿堂级马卡龙大师</div>
+          <div class="addr">18 rue Ste-Croix de la Bretonnerie, 4区</div>
+          <div class="desc">殿堂级马卡龙大师，世界级品质。招牌Ispahan（玫瑰荔枝覆盆子），买手信首选。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1180191-Reviews-Pierre_Herme-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 2-3€/个</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=18+rue+Ste-Croix+de+la+Bretonnerie,+Paris+4" target="_blank" class="btn">📍 地图</a> <a href="https://pierreherme.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1180191-Reviews-Pierre_Herme-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=800&q=80" alt="Du Pain et des Idées" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Heritage Bakery</div>
+          <h4>Du Pain et des Idées</h4>
+          <div class="en-name">1870年文物建筑</div>
+          <div class="addr">34 rue Yves Toudic, 10区</div>
+          <div class="desc">1870年历史建筑（分类保护文物），100%有机。巧克力开心果卷必点，面包爱好者的朝圣地。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524113-Reviews-Du_Pain_et_des_Idees-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 3-6€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=34+rue+Yves+Toudic,+Paris+10" target="_blank" class="btn">📍 地图</a> <a href="https://dupainetdesidees.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524113-Reviews-Du_Pain_et_des_Idees-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1486427944544-d2c246c4df6e?w=800&q=80" alt="Pain de Sucre" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Art & Flavor</div>
+          <h4>Pain de Sucre</h4>
+          <div class="en-name">Gault&Millau十佳</div>
+          <div class="addr">14 rue Rambuteau, 3区</div>
+          <div class="desc">Gault & Millau法国十佳甜品店，Moorea椰子造型甜品令人惊叹。甜品与艺术的交汇。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524112-Reviews-Pain_de_Sucre-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 6-10€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=14+rue+Rambuteau,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://patisseriepaindesucre.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524112-Reviews-Pain_de_Sucre-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=80" alt="Meert" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Since 1761</div>
+          <h4>Meert</h4>
+          <div class="en-name">历史品牌华夫饼</div>
+          <div class="addr">16 rue Elzevir, 3区</div>
+          <div class="desc">1761年创立的历史品牌，比利时华夫饼配马达加斯加香草奶油。两百六十余年的甜蜜传承。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524111-Reviews-Meert-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 5-9€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=16+rue+Elzevir,+Paris+3" target="_blank" class="btn">📍 地图</a> <a href="https://meertparis.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524111-Reviews-Meert-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=800&q=80" alt="Bontemps" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Tea Salon</div>
+          <h4>Bontemps</h4>
+          <div class="en-name">甜品沙龙+餐厅</div>
+          <div class="addr">玛黑区</div>
+          <div class="desc">甜品沙龙+餐厅，黄油曲奇和柠檬蛋糕。适合下午茶的优雅空间，感受巴黎人的悠闲。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524110-Reviews-Bontemps-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 8-15€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=Bontemps+Patisserie+Marais+Paris" target="_blank" class="btn">📍 地图</a> <a href="https://bontemps-patisserie.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1524110-Reviews-Bontemps-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?w=800&q=80" alt="Popelini" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Choux Specialist</div>
+          <h4>Popelini</h4>
+          <div class="en-name">泡芙专门店</div>
+          <div class="addr">13 rue Alibert, 10区</div>
+          <div class="desc">泡芙专门店，创意口味（橙花、黑巧克力等），近共和广场。小巧精致的甜蜜世界。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577681-Reviews-Popelini-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 3-5€</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=13+rue+Alibert,+Paris+10" target="_blank" class="btn">📍 地图</a> <a href="https://popelini.com" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d2577681-Reviews-Popelini-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ SHOPPING GUIDE ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=1600&q=80" alt="Shopping" loading="lazy">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Five</div>
+    <h3>玛黑区购物指南</h3>
+    <div class="sub">Le Marais Shopping Guide</div>
+  </div>
+</div>
+<section id="shopping" class="section-cream">
+  <div class="container">
+    <div class="section-header" style="color:var(--navy)">
+      <div class="label" style="color:var(--gold-dark)">Vintage</div>
+      <h2 style="color:var(--navy);font-size:28px">中古店精选</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="info-table">
+      <tr><th>店名</th><th>地址</th><th>特色</th></tr>
+      <tr><td><strong>Odetta</strong></td><td><a href="https://maps.google.com/maps?q=76+rue+des+Tournelles,+Paris+3" target="_blank">76 rue des Tournelles, 3区</a></td><td>The Row、Prada、Jil Sander、Margiela等当代奢华中古</td></tr>
+      <tr><td><strong>Gaijin Paris</strong></td><td><a href="https://maps.google.com/maps?q=20+rue+du+Pont+aux+Choux,+Paris+3" target="_blank">20 rue du Pont aux Choux, 3区</a></td><td>日本设计师中古：山本耀司、CDG、三宅一生、sacai</td></tr>
+      <tr><td><strong>Vintage Paris</strong></td><td><a href="https://maps.google.com/maps?q=97+rue+Vieille+du+Temple,+Paris+3" target="_blank">97 rue Vieille du Temple, 3区</a></td><td>稀有Chanel/Hermès包袋、珠宝、腕表、围巾</td></tr>
+      <tr><td><strong>Free'P'Star</strong></td><td><a href="https://maps.google.com/maps?q=52+rue+de+la+Verrerie,+Paris+4" target="_blank">52 rue de la Verrerie, 4区</a></td><td>平价中古，本地人最爱，同一条街有两家店</td></tr>
+      <tr><td><strong>Come on Eileen</strong></td><td><a href="https://maps.google.com/maps?q=40+rue+de+Rivoli,+Paris+4" target="_blank">40 rue de Rivoli, 4区</a></td><td>三层楼：地下男装、一楼女装、二楼童装，品质二手</td></tr>
+    </table>
+
+    <div style="height:60px"></div>
+    <div class="section-header" style="color:var(--navy)">
+      <div class="label" style="color:var(--gold-dark)">Concept Store</div>
+      <h2 style="color:var(--navy);font-size:28px">买手店精选</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="info-table">
+      <tr><th>店名</th><th>地址</th><th>特色</th></tr>
+      <tr><td><strong>Merci</strong></td><td><a href="https://maps.google.com/maps?q=111+blvd+Beaumarchais,+Paris+3" target="_blank">111 blvd Beaumarchais, 3区</a></td><td>1500平米生活方式概念店，时尚/家居/文具/咖啡馆</td></tr>
+      <tr><td><strong>Dover Street Market</strong></td><td><a href="https://maps.google.com/maps?q=35-37+rue+des+Francs-Bourgeois,+Paris+4" target="_blank">35-37 rue des Francs-Bourgeois, 4区</a></td><td>17世纪豪宅中的时尚殿堂，2024年新开，三层1100平米</td></tr>
+      <tr><td><strong>The Broken Arm</strong></td><td><a href="https://maps.google.com/maps?q=12+rue+Perree,+Paris+3" target="_blank">12 rue Perree, 3区</a></td><td>上玛黑区潮流先锋概念店+咖啡，2013年开业</td></tr>
+      <tr><td><strong>Fleux'</strong></td><td><a href="https://maps.google.com/maps?q=39-52+rue+Ste-Croix+de+la+Bretonnerie,+Paris+4" target="_blank">39-52 rue Ste-Croix de la Bretonnerie, 4区</a></td><td>设计+生活方式多店铺，同一条街多个门面</td></tr>
+      <tr><td><strong>Buly 1803</strong></td><td><a href="https://maps.google.com/maps?q=45+rue+de+Saintonge,+Paris+3" target="_blank">45 rue de Saintonge, 3区</a></td><td>传统药房美学香氛品牌，木质内饰，精美包装</td></tr>
+    </table>
+
+    <div style="height:60px"></div>
+    <div class="section-header" style="color:var(--navy)">
+      <div class="label" style="color:var(--gold-dark)">Specialty</div>
+      <h2 style="color:var(--navy);font-size:28px">其他特色店</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="info-table">
+      <tr><th>店名</th><th>地址</th><th>特色</th></tr>
+      <tr><td><strong>Frédéric Malle</strong></td><td><a href="https://maps.google.com/maps?q=13+rue+des+Francs-Bourgeois,+Paris+3" target="_blank">13 rue des Francs-Bourgeois, 3区</a></td><td>顶级调香旗舰店，高端香水定制体验</td></tr>
+      <tr><td><strong>Empreintes</strong></td><td><a href="https://maps.google.com/maps?q=Empreintes+Marais+Paris+3" target="_blank">上玛黑区, 3区</a></td><td>250+法国手工艺人作品，陶瓷/珠宝/家居</td></tr>
+      <tr><td><strong>Ofr. Bookshop</strong></td><td><a href="https://maps.google.com/maps?q=Ofr+Bookshop+Marais+Paris+3" target="_blank">上玛黑区, 3区</a></td><td>小众艺术/设计/摄影书店，独立杂志，创意人士圣地</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════ SEINE CRUISE ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce65f6?w=1600&q=80" alt="Seine Night" loading="lazy">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Six</div>
+    <h3>塞纳河游船晚餐</h3>
+    <div class="sub">Seine Dinner Cruise</div>
+  </div>
+</div>
+<section id="cruise" class="section-dark">
+  <div class="container-wide">
+    <div class="cruise-card">
+      <div class="img-side"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&q=80" alt="Don Juan II" loading="lazy"></div>
+      <div class="text-side">
+        <div class="tag">首选推荐 · Michelin Star</div>
+        <h4>Don Juan II</h4>
+        <div class="price">€240-250 / 人</div>
+        <ul>
+          <li>塞纳河唯一米其林一星游船</li>
+          <li>Chef Frédéric Anton（Le Pré Catalan三星主厨）</li>
+          <li>2.5小时航程，菜品在标志性景点前精心上菜</li>
+          <li>Port Debilly出发（面对埃菲尔铁塔）</li>
+          <li>建议提前1-2个月预订</li>
+        </ul>
+        <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210505-Reviews-Don_Juan_II-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €240-250</span></div>
+        <div class="actions"><a href="https://maps.google.com/maps?q=Port+Debilly+Paris" target="_blank" class="btn">📍 地图</a> <a href="https://donjuan2.yachtsdeparis.fr/en" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210505-Reviews-Don_Juan_II-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+      </div>
+    </div>
+    <div class="cruise-card" style="margin-top:30px">
+      <div class="text-side">
+        <div class="tag">电动静音 · Zero Emission</div>
+        <h4>Ducasse sur Seine</h4>
+        <div class="price">€175-525 / 人</div>
+        <ul>
+          <li>Alain Ducasse主厨的电动游船</li>
+          <li>100%静音零排放，全景玻璃窗</li>
+          <li>约2小时航程，极致观景体验</li>
+          <li>仅周三至周日运营</li>
+        </ul>
+        <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d3700066-Reviews-Ducasse_sur_Seine-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €175-525</span></div>
+        <div class="actions"><a href="https://maps.google.com/maps?q=Ducasse+sur+Seine+Paris" target="_blank" class="btn">📍 地图</a> <a href="https://www.ducasse-seine.com/en" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d3700066-Reviews-Ducasse_sur_Seine-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+      </div>
+      <div class="img-side"><img src="https://images.unsplash.com/photo-1478391679764-b2d8b3cd1e94?w=800&q=80" alt="Ducasse sur Seine" loading="lazy"></div>
+    </div>
+    <div class="cruise-card" style="margin-top:30px">
+      <div class="img-side"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Le Diamant Bleu" loading="lazy"></div>
+      <div class="text-side">
+        <div class="tag">浪漫之选 · Romance</div>
+        <h4>Le Diamant Bleu</h4>
+        <div class="price">€89-144 / 人</div>
+        <ul>
+          <li>34扇全景窗的现代设计游船</li>
+          <li>400平米空调用餐区</li>
+          <li>2.5小时含3道式晚餐</li>
+          <li>现场音乐+DJ，适合浪漫约会</li>
+        </ul>
+        <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210504-Reviews-Le_Diamant_Bleu-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €89-144</span></div>
+        <div class="actions"><a href="https://maps.google.com/maps?q=Le+Diamant+Bleu+Seine+Paris" target="_blank" class="btn">📍 地图</a> <a href="https://www.le-diamant-bleu.fr/en/" target="_blank" class="btn">📞 官网</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210504-Reviews-Le_Diamant_Bleu-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════ RESTAURANTS ═══════════ -->
+<div class="image-banner">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="Fine Dining">
+  <div class="overlay">
+    <div class="label" style="font-size:13px;letter-spacing:6px;color:var(--gold);margin-bottom:15px">Chapter Seven</div>
+    <h3>完整餐厅指南</h3>
+    <div class="sub">Restaurant Guide · 10 Recommendations</div>
+  </div>
+</div>
+<section id="restaurants" class="section-charcoal">
+  <div class="container-wide">
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Cafe des Musees" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Classic Bistro · 25-40€</div>
+          <h4>Cafe des Musees</h4>
+          <div class="en-name">经典法式小酒馆</div>
+          <div class="addr">49 rue de Turenne, 3区</div>
+          <div class="desc">招牌红酒炖牛肉。朴实无华的老派巴黎小酒馆风情。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210507-Reviews-Cafe_des_Musees-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €25-40</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=49+rue+de+Turenne+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142726412" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210507-Reviews-Cafe_des_Musees-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=800&q=80" alt="Bistrot des Tournelles" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Modern Bistro · 37-58€</div>
+          <h4>Bistrot des Tournelles</h4>
+          <div class="en-name">现代法式小酒馆</div>
+          <div class="addr">6 rue des Tournelles, 4区</div>
+          <div class="desc">Le Fooding 2023年度最佳小酒馆，现代法式料理的杰出代表。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210508-Reviews-Bistrot_des_Tournelles-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €37-58</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=6+rue+des+Tournelles+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142784035" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210508-Reviews-Bistrot_des_Tournelles-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80" alt="Chez Janou" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Provence · 30-55€</div>
+          <h4>Chez Janou</h4>
+          <div class="en-name">普罗旺斯风味</div>
+          <div class="addr">2 rue Roger Verlomme, 3区</div>
+          <div class="desc">80+种茴香酒，招牌无限巧克力慕斯。南法阳光般的温暖氛围。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.thefork.com/restaurant/chez-janou/39781" target="_blank">TheFork</a> <span class="price-tag">💰 €30-55</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=2+rue+Roger+Verlomme+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142726412" class="btn">📞 预订</a> <a href="https://www.thefork.com/restaurant/chez-janou/39781" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80" alt="Auberge Nicolas Flamel" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Michelin ⭐ · 128-178€</div>
+          <h4>Auberge Nicolas Flamel</h4>
+          <div class="en-name">米其林一星 · 1407年建筑</div>
+          <div class="addr">51 rue Montmorency, 3区</div>
+          <div class="desc">巴黎最古老建筑中的米其林一星体验。六百年历史与现代法餐的完美融合。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210509-Reviews-Auberge_Nicolas_Flamel-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €128-178</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=51+rue+Montmorency+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142024190" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210509-Reviews-Auberge_Nicolas_Flamel-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?w=800&q=80" alt="Parcelles" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Wine Bistro · 50-55€</div>
+          <h4>Parcelles</h4>
+          <div class="en-name">小酒馆 + 葡萄酒</div>
+          <div class="addr">13 rue Chapon, 3区</div>
+          <div class="desc">1936年风格，铜制吧台+亚麻桌布+复古瓷砖。时光仿佛倒流的迷人空间。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210510-Reviews-Parcelles-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €50-55</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=13+rue+Chapon+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142784035" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210510-Reviews-Parcelles-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1528823872057-9c018a7a7553?w=800&q=80" alt="Au Bourguignon du Marais" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Bourgogne · 30-45€</div>
+          <h4>Au Bourguignon du Marais</h4>
+          <div class="en-name">勃艮第美食专门店</div>
+          <div class="addr">52 rue Francois Miron, 4区</div>
+          <div class="desc">100%勃艮第酒单。如同置身勃艮第黄金丘陵的品酒之旅。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210511-Reviews-Au_Bourguignon_du_Marais-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €30-45</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=52+rue+Francois+Miron+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142784035" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210511-Reviews-Au_Bourguignon_du_Marais-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Restaurant Allard" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Legend · 34-65€</div>
+          <h4>Restaurant Allard</h4>
+          <div class="en-name">1932年传奇 · Alain Ducasse监制</div>
+          <div class="addr">41 rue St-Andre-des-Arts, 6区</div>
+          <div class="desc">招牌Cassoulet和Coq au Vin。近百年的传奇依然闪耀。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://restaurant-allard.fr/en/" target="_blank">官网</a> <span class="price-tag">💰 €34-65</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=41+rue+St-Andre-des-Arts+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33143261415" class="btn">📞 预订</a> <a href="https://restaurant-allard.fr/en/" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Le Comptoir du Relais" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Bistronomy · 35-50€</div>
+          <h4>Le Comptoir du Relais</h4>
+          <div class="en-name">Bistronomy先驱</div>
+          <div class="addr">5 carrefour de l'Odéon, 6区</div>
+          <div class="desc">Chef Yves Camdeborde开创小酒馆新风运动的传奇之地。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://hotel-paris-relais-saint-germain.com/en/restaurant-le-comptoir" target="_blank">官网</a> <span class="price-tag">💰 €35-50</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=5+carrefour+de+l+Odeon+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33143290027" class="btn">📞 预订</a> <a href="https://hotel-paris-relais-saint-germain.com/en/restaurant-le-comptoir" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" alt="Anne" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Michelin ⭐ · 65-85€</div>
+          <h4>Anne</h4>
+          <div class="en-name">孚日广场 · 米其林一星</div>
+          <div class="addr">28 Place des Vosges, 4区</div>
+          <div class="desc">Chef Mathieu Pacaud。Pavillon de la Reine酒店内的典雅体验。</div>
+          <div class="rating"><span class="stars">★★★★★</span> <a href="https://en.pavillon-de-la-reine.com/restaurant" target="_blank">官网</a> <span class="price-tag">💰 €65-85</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=28+Place+des+Vosges+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33140291919" class="btn">📞 预订</a> <a href="https://en.pavillon-de-la-reine.com/restaurant" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80" alt="Les Philosophes" loading="lazy"></div>
+        <div class="card-body">
+          <div class="tag">Terrace · 25-40€</div>
+          <h4>Les Philosophes</h4>
+          <div class="en-name">露台小酒馆</div>
+          <div class="addr">28 rue Vieille du Temple, 4区</div>
+          <div class="desc">经典法式洋葱汤、鸭腿肉。坐在露台上看人来人往，感受最巴黎的午后时光。</div>
+          <div class="rating"><span class="stars">★★★★☆</span> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210512-Reviews-Les_Philosophes-Paris_Ile_de_France.html" target="_blank">TripAdvisor</a> <span class="price-tag">💰 €25-40</span></div>
+          <div class="actions"><a href="https://maps.google.com/maps?q=28+rue+Vieille+du+Temple+Paris" target="_blank" class="btn">📍 地图</a> <a href="tel:+33142784035" class="btn">📞 预订</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g187147-d1210512-Reviews-Les_Philosophes-Paris_Ile_de_France.html" target="_blank" class="btn">⭐ 点评</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PRACTICAL INFO ═══════════ -->
+<section id="practical" class="section-cream">
+  <div class="container">
+    <div class="section-header" style="color:var(--navy)">
+      <div class="label" style="color:var(--gold-dark)">Chapter Eight</div>
+      <h2 style="color:var(--navy)">实用信息</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="info-table">
+      <tr><th>项目</th><th>详情</th></tr>
+      <tr><td class="label-cell">签证</td><td>中国护照需办理申根签证，建议提前4-6周申请</td></tr>
+      <tr><td class="label-cell">电话卡</td><td>在CDG机场或出发前购买欧洲SIM卡（Orange/SFR），建议选含流量套餐</td></tr>
+      <tr><td class="label-cell">货币</td><td>欧元，大部分商店和餐厅接受信用卡，建议携带200-300欧现金备用</td></tr>
+      <tr><td class="label-cell">打车App</td><td>Uber、Bolt、FREE NOW（G7出租车），均可信用卡支付</td></tr>
+      <tr><td class="label-cell">小费</td><td>餐厅账单通常已含服务费，可额外给5-10%；出租车取整即可</td></tr>
+      <tr><td class="label-cell">天气</td><td>3月巴黎气温5-12°C，春寒料峭，建议多层穿搭+轻薄羽绒+雨具</td></tr>
+      <tr><td class="label-cell">安全</td><td>注意扒手，尤其在旅游区；贵重物品贴身保管</td></tr>
+      <tr><td class="label-cell">机场交通</td><td>CDG到酒店出租车约55-65欧，行程45-60分钟</td></tr>
+      <tr><td class="label-cell">退税</td><td>非欧盟居民单店消费100欧以上可申请退税（15-20%），机场办理</td></tr>
+    </table>
+
+    <div style="height:40px"></div>
+    <div class="section-header" style="color:var(--navy)">
+      <h2 style="color:var(--navy);font-size:24px">常用法语</h2>
+    </div>
+    <table class="info-table">
+      <tr><td><strong>Bonjour</strong></td><td>你好</td></tr>
+      <tr><td><strong>Merci beaucoup</strong></td><td>非常感谢</td></tr>
+      <tr><td><strong>S'il vous plaît</strong></td><td>请</td></tr>
+      <tr><td><strong>L'addition, s'il vous plaît</strong></td><td>请买单</td></tr>
+      <tr><td><strong>Parlez-vous anglais?</strong></td><td>您说英语吗？</td></tr>
+      <tr><td><strong>Excusez-moi</strong></td><td>打扰一下</td></tr>
+      <tr><td><strong>Où sont les toilettes?</strong></td><td>洗手间在哪？</td></tr>
+      <tr><td><strong>C'est combien?</strong></td><td>多少钱？</td></tr>
+      <tr><td><strong>Une carafe d'eau</strong></td><td>请给一壶自来水（免费）</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════ EXPENSE ═══════════ -->
+<section id="expense" class="section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="label">Chapter Nine</div>
+      <h2>费用预估</h2>
+      <div class="divider"><span class="divider-line"></span><span class="divider-dot"></span><span class="divider-line"></span></div>
+    </div>
+    <table class="expense-table">
+      <tr><th>项目</th><th>每人</th><th>两人合计</th><th>备注</th></tr>
+      <tr><td>机票（已订）</td><td>—</td><td>—</td><td>CA933/CA934 国航</td></tr>
+      <tr><td>酒店（7晚）</td><td>—</td><td>€2,100-2,800</td><td>共和广场万丽酒店</td></tr>
+      <tr><td>餐饮（7天）</td><td>€150-200/天</td><td>€2,100-2,800</td><td>午+晚+咖啡+甜品</td></tr>
+      <tr><td>塞纳河游船</td><td>€240-250</td><td>€480-500</td><td>Don Juan II 米其林一星</td></tr>
+      <tr><td>购物</td><td>—</td><td>€2,000-5,000</td><td>中古+买手店+设计师品牌</td></tr>
+      <tr><td>出租车/交通</td><td>€30-50/天</td><td>€420-700</td><td>机场接送+日常出行</td></tr>
+      <tr><td>杂项</td><td>—</td><td>€200-300</td><td>SIM卡+小费+应急</td></tr>
+      <tr class="total"><td><strong>总计（不含机票）</strong></td><td>—</td><td><strong>€7,300-12,100</strong></td><td><strong>两人8天</strong></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="hero-ornament" style="margin-bottom:30px"></div>
+  <div class="closing">祝您在巴黎度过最完美的假期</div>
+  <div style="height:15px"></div>
+  <div class="sub">2026 · A Perfect Escape of Leisure, Gastronomy & Style</div>
+  <div class="hero-diamond" style="margin:30px auto"></div>
+  <div style="font-size:12px;color:rgba(255,255,255,0.3);letter-spacing:2px">PARIS VACATION GUIDE · 巴黎松弛度假计划</div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
